@@ -1,7 +1,7 @@
 
 ## Scenario 1
 
-[PAGE](https://timeline-report-staging.bitovi-jira.com/?jql=type+%3D+Milestone&loadChildren=true&primaryIssueType=Initiative&groupBy=parent&secondaryReportType=status&timingCalculations=Epic%3AchildrenOnly%2CStory%3AparentOnly&showPercentComplete=true) tests:
+[PAGE](https://timeline-report-staging.bitovi-jira.com/?jql=type+%3D+Outcome&loadChildren=true&primaryIssueType=Initiative&groupBy=parent&secondaryReportType=status&timingCalculations=Epic%3AchildrenOnly%2CStory%3AparentOnly&showPercentComplete=true) tests:
 
 - Loading children
 - Start/Due dates
